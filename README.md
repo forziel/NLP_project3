@@ -2,7 +2,7 @@
 
 **NLP Project III** — Overcoming local LLM context window limitations using a hierarchical Map-Reduce summarization pipeline with Ollama and `qwen2.5:7b-instruct-q5_K_M` on the **GovReport** dataset.
 
-- **Author:** Ali
+- **Author:** Ali Güvenç
 - **Course:** NLP — Project III
 
 ---
